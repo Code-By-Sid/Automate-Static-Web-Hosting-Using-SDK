@@ -1,4 +1,7 @@
+
 # 🚀 Static Website Hosting Automation using AWS SDK (Boto3)
+
+http://static-website-hosting-buc-ket.s3-website.ap-south-1.amazonaws.com/
 
 ## 📌 Project Overview
 
